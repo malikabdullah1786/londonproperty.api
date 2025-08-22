@@ -1,0 +1,22 @@
+### Environment Directory ###
+secret
+files
+
+### PHPMailer ###
+# PHP-SMTP
+
+### Visual Studio Code ###
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+## Local History for Visual Studio Code ##
+.history/
+## Built Visual Studio Code Extensions ##
+*.vsix
+## Visual Studio Code Patch ##
+## Ignore all local history of files ##
+.history
+.ionide
